@@ -7,7 +7,36 @@ No nodes, no server routes, no file access. Everything happens in the browser th
 
 ## Installation
 
-Copy the `ComfyUI-Mykee-TabStyler` folder into `ComfyUI/custom_nodes/` and restart ComfyUI.
+### Option 1: ComfyUI-Manager / Comfy Registry
+
+Search for **Mykee Tab Styler** in ComfyUI-Manager and install it, or use the Comfy CLI:
+
+```bash
+comfy node install comfyui-mykee-tabstyler
+```
+
+### Option 2: git clone
+
+Open a terminal in your `ComfyUI/custom_nodes/` folder and run:
+
+```bash
+git clone https://github.com/Mykeehu/ComfyUI-Mykee-TabStyler.git
+```
+
+To update later:
+
+```bash
+cd ComfyUI-Mykee-TabStyler
+git pull
+```
+
+### Option 3: manual download
+
+Download the repository as a ZIP (**Code → Download ZIP**) and extract it into `ComfyUI/custom_nodes/`.
+GitHub names the extracted folder `ComfyUI-Mykee-TabStyler-main`; you can rename it to `ComfyUI-Mykee-TabStyler`.
+Make sure that `__init__.py` sits directly inside that folder, not one level deeper.
+
+Restart ComfyUI after installing. No Python dependencies are needed.
 Settings are under **Settings → Mykee Tab Styler**.
 
 ## Settings
@@ -42,6 +71,10 @@ Tabs with unsaved changes keep the reserved space, because the unsaved dot sits 
 
 Written for and checked against the ComfyUI frontend 1.61.13 and 1.62.0 tab markup.
 Future frontend versions may change the markup. If the tabs stop reacting to the settings, turn the extension off and report the frontend version.
+
+## Credits
+
+The code of this extension was written by Claude (Anthropic's AI assistant), based on the ideas, design and testing of Mykee.
 
 ## Security
 
