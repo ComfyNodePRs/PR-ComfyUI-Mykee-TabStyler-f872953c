@@ -1,0 +1,20 @@
+[project]
+name = "comfyui-mykee-tabstyler"
+description = "Frontend-only extension that makes ComfyUI workflow tabs readable: font family, size and weight, padding, minimum width, shrink or scroll mode, space saving and active tab accents. No nodes, no server routes."
+version = "1.0.0"
+license = { file = "LICENSE" }
+readme = "README.md"
+dependencies = []
+classifiers = [
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Repository = "https://github.com/Mykeehu/ComfyUI-Mykee-TabStyler"
+"Bug Tracker" = "https://github.com/Mykeehu/ComfyUI-Mykee-TabStyler/issues"
+
+[tool.comfy]
+PublisherId = "mykeehu"
+DisplayName = "Mykee Tab Styler"
+Icon = ""
+includes = []
